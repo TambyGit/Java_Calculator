@@ -21,4 +21,9 @@ public class CalculatorTest {
     void testAddLargeNumbers() {
         assertEquals(1000000, Calculator.add(500000, 500000));
     }
+    @Test
+    void testAddNegativeNumbers() {
+        assertEquals(-8, Calculator.add(-4, -4));
+    }
+
 }
